@@ -1,14 +1,13 @@
 AI-Powered Parametric Insurance for Gig Delivery Partners
+
 Problem Statement
-Delivery partners in India (food, grocery, e-commerce) lose 20–30% of their income due to uncontrollable external disruptions like:
-Heavy rain / floods
 
-
-Extreme heat / pollution
-
-
-Curfews / sudden closures
-
+   Delivery partners in India (food, grocery, e-commerce) lose 20–30% of their income due to uncontrollable external disruptions like:
+     
+      
+   Heavy rain / floods
+   Extreme heat / pollution
+   Curfews / sudden closures
 
 Currently, there is no income protection system, forcing workers to bear the loss entirely.
 
